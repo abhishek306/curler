@@ -1,0 +1,71 @@
+{
+  "collections": [
+    {
+      "id": "1",
+      "name": "Examples",
+      "requests": [
+        {
+          "id": "ex-001",
+          "name": "GET public API",
+          "method": "GET",
+          "url": "https://httpbin.org/get",
+          "headers": [
+            {
+              "key": "accept",
+              "value": "application/json",
+              "enabled": true
+            }
+          ],
+          "params": [],
+          "body": "",
+          "bodyType": "none",
+          "resolve": [],
+          "followRedirects": true,
+          "verifySsl": true,
+          "timeout": 30,
+          "extractors": []
+        },
+        {
+          "id": "ex-002",
+          "name": "POST JSON",
+          "method": "POST",
+          "url": "https://httpbin.org/post",
+          "headers": [
+            {
+              "key": "content-type",
+              "value": "application/json",
+              "enabled": true
+            }
+          ],
+          "params": [],
+          "body": "{\"hello\": \"world\"}",
+          "bodyType": "json",
+          "resolve": [],
+          "followRedirects": true,
+          "verifySsl": true,
+          "timeout": 30,
+          "extractors": []
+        }
+      ]
+    }
+  ],
+  "environments": [
+    {
+      "id": "env-001",
+      "name": "Local",
+      "variables": [
+        {
+          "key": "BASE_URL",
+          "value": "http://localhost:8000",
+          "description": "API base URL"
+        },
+        {
+          "key": "TOKEN",
+          "value": "",
+          "description": "Auth token - filled by extractor"
+        }
+      ]
+    }
+  ],
+  "activeEnvironmentId": "env-001"
+}
